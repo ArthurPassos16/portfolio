@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Unbounded } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { content, getLang, type Params, profile } from "@/lib/data";
 import "../globals.css";
 
@@ -52,6 +53,7 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
         className={`${geistSans.variable} ${geistMono.variable} ${unbounded.variable} font-sans text-zinc-100 antialiased`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
