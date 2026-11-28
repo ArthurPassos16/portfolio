@@ -31,6 +31,19 @@ const pt = {
   ...fromMaster("pt"),
   caseStudies: [
     {
+      app: "App financeiro do setor público",
+      client: "Citiesoft · 2026 · cliente confidencial",
+      problem: "App de benefícios e pagamentos para a população, com requisitos de segurança de nível bancário. Em homologação, com previsão de atender cerca de 20 mil beneficiários.",
+      role: [
+        "Segurança do dispositivo com Play Integrity (Android) e App Attest (iOS), validada pelo back-end, e autenticação OAuth com Keycloak.",
+        "Verificação de identidade com prova de vida facial (AWS Rekognition) e leitura de cartões NFC para pagamentos, por platform channels em Kotlin e Swift; no iOS, escrevi a leitura NFC direto em Swift quando o pacote Flutter não atendia.",
+        "CI que valida cada pull request em cerca de 10 minutos no Jenkins, publicação automatizada por ambiente (Azure Pipelines e Fastlane) que gera, assina e envia a versão certa para as lojas em 30 a 60 minutos, e 98% das sessões sem crash em homologação (Firebase Crashlytics).",
+      ],
+      stack: ["Flutter", "Kotlin", "Swift", "Clean Architecture", "BLoC", "Keycloak"],
+      images: [] as string[],
+      repo: undefined,
+    },
+    {
       app: "MTUR Games",
       client: "Ministério do Turismo + UFMA · 2025",
       problem: "Aplicativo de capacitação para profissionais do turismo, com dez jogos sobre acessibilidade no atendimento a turistas com deficiência ou mobilidade reduzida.",
@@ -72,12 +85,12 @@ const pt = {
   series: {} as Record<string, string>,
   status: {} as Record<string, string>,
   ui: {
-    title: "Arthur Passos | Desenvolvedor Mobile Flutter",
-    description: "Portfólio de Arthur Marinho dos Passos, desenvolvedor mobile Flutter e Dart com +5.500 downloads em 23 apps publicados.",
+    title: "Arthur Passos | Desenvolvedor Mobile · Apps financeiros seguros",
+    description: "Portfólio de Arthur Marinho dos Passos, desenvolvedor mobile que constrói apps financeiros seguros com Flutter, Kotlin e Swift. 23 apps publicados e mais de 5.500 downloads.",
     nav: { about: "Sobre", apps: "Projetos", experience: "Experiência", skills: "Tecnologias", education: "Formação", contact: "Contato" },
     seeApps: "Ver apps",
     resume: "Currículo PDF",
-    resumeHref: "/Curriculo_Arthur_Marinho_dos_Passos.pdf",
+    resumeHref: "/projects/Curriculo_Arthur_Marinho_dos_Passos.pdf",
     appsTitle: "Projetos",
     catalogTitle: "Catálogo de apps",
     groups: { published: "Publicados", unpublished: "Não publicados" },
@@ -90,7 +103,7 @@ const pt = {
     contactTitle: "Contato",
     switchLang: { label: "EN", href: "/en", aria: "Read in English" },
     theme: { light: "Tema claro", dark: "Tema escuro" },
-    ogTagline: "Desenvolvedor Mobile · Flutter e Dart",
+    ogTagline: "Apps financeiros seguros · Flutter, Kotlin e Swift",
     ogStats: (n: number) => `+5.500 downloads em ${n} apps · App Store + Google Play`,
   },
 };
@@ -99,6 +112,19 @@ const en: typeof pt = {
   locale: "en-US",
   ...fromMaster("en"),
   caseStudies: [
+    {
+      app: "Public-sector financial app",
+      client: "Citiesoft · 2026 · confidential client",
+      problem: "Benefits and payments app for citizens, with banking-grade security requirements. In user acceptance testing, expected to serve around 20,000 beneficiaries.",
+      role: [
+        "Device security with Play Integrity (Android) and App Attest (iOS), validated by the back end, and OAuth authentication with Keycloak.",
+        "Identity verification with face liveness (AWS Rekognition) and NFC card reading for payments, through platform channels in Kotlin and Swift; on iOS, I wrote the NFC reading directly in Swift when the Flutter package fell short.",
+        "CI pipeline that validates each pull request in about 10 minutes on Jenkins, automated per-environment releases (Azure Pipelines and Fastlane) that build, sign and ship the right version to both stores in 30 to 60 minutes, and 98% crash-free sessions in user acceptance testing (Firebase Crashlytics).",
+      ],
+      stack: ["Flutter", "Kotlin", "Swift", "Clean Architecture", "BLoC", "Keycloak"],
+      images: [] as string[],
+      repo: undefined,
+    },
     {
       app: "MTUR Games",
       client: "Ministry of Tourism + UFMA · 2025",
@@ -149,12 +175,12 @@ const en: typeof pt = {
     "Em breve": "Coming soon",
   },
   ui: {
-    title: "Arthur Passos | Flutter Mobile Developer",
-    description: "Portfolio of Arthur Marinho dos Passos, Flutter and Dart mobile developer with 5,500+ downloads across 23 published apps.",
+    title: "Arthur Passos | Mobile Developer · Secure financial apps",
+    description: "Portfolio of Arthur Marinho dos Passos, a mobile developer building secure financial apps with Flutter, Kotlin and Swift. 23 published apps and 5,500+ downloads.",
     nav: { about: "About", apps: "Projects", experience: "Experience", skills: "Technologies", education: "Education", contact: "Contact" },
     seeApps: "See apps",
     resume: "Résumé PDF",
-    resumeHref: "/Resume_Arthur_Marinho_dos_Passos.pdf",
+    resumeHref: "/projects/Resume_Arthur_Marinho_dos_Passos.pdf",
     appsTitle: "Projects",
     catalogTitle: "App catalog",
     groups: { published: "Published", unpublished: "Not published" },
@@ -167,7 +193,7 @@ const en: typeof pt = {
     contactTitle: "Contact",
     switchLang: { label: "PT", href: "/", aria: "Ler em português" },
     theme: { light: "Light theme", dark: "Dark theme" },
-    ogTagline: "Mobile Developer · Flutter & Dart",
+    ogTagline: "Secure financial apps · Flutter, Kotlin & Swift",
     ogStats: (n: number) => `5,500+ downloads across ${n} apps · App Store + Google Play`,
   },
 };

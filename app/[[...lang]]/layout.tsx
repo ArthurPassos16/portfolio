@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       type: "website",
       title: ui.title,
       description: ui.description,
-      locale: content[lang].locale.replace("-", "_"), images: [{ url: `/og/${lang}`, width: 1200, height: 630, alt: `${profile.name} · Flutter` }] },
+      locale: content[lang].locale.replace("-", "_"), images: [{ url: `/og/${lang}`, width: 1200, height: 630, alt: `${profile.name} · Mobile` }] },
   };
 }
 

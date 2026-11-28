@@ -40,7 +40,8 @@
     "ci_por_pr": "~10 min (formatação, análise estática, testes automatizados, gate de cobertura)",
     "beneficiarios_previstos": "~20 mil no lançamento (previsão)",
     "mtur_games_jogos": 10,
-    "_pendentes": "cobertura de testes em %, tempo de release antes/depois, ganho de performance medido"
+    "_pendentes": "cobertura de testes em %, tempo de release antes/depois, ganho de performance medido",
+    "publicacao_lojas": "30 a 60 min por ambiente (Azure Pipelines + Fastlane: escolhe a versão do ambiente, gera, assina e envia para as duas lojas)"
   },
   "titulo": {
     "pt": "Desenvolvedor Mobile | Apps financeiros seguros com Flutter, Kotlin e Swift",
@@ -75,18 +76,18 @@
       ],
       "bullets": {
         "pt": [
-          "Construí em Flutter um app financeiro do setor público com requisitos de segurança de nível bancário, hoje em homologação com 98% das sessões sem crash e previsão de atender cerca de 20 mil beneficiários no lançamento.",
-          "Criei o fluxo de verificação de identidade que une extração de dados de documento e prova de vida facial com AWS Rekognition, integrado via platform channels em Kotlin e Swift.",
-          "Implementei autenticação OAuth com Keycloak e segurança de dispositivo com App Attest (iOS) e Play Integrity (Android), e destravei a leitura NFC no iOS com um platform channel nativo quando o pacote Flutter não atendia.",
-          "Estruturei a CI que valida cada pull request em cerca de 10 minutos no Jenkins (formatação, análise estática, testes automatizados e gate de cobertura), escrevi testes de integração com integration_test e automatizei a publicação nas lojas com Fastlane.",
-          "Atuo como referência técnica do time: defini os padrões de arquitetura (Clean Architecture, BLoC/Cubit, get_it, go_router), faço code review dos pull requests e apoio as decisões técnicas junto ao Tech Lead."
+          "Construí, em Flutter com integrações nativas em Kotlin e Swift, um app financeiro do setor público com requisitos de segurança de nível bancário, hoje em homologação e com previsão de atender cerca de 20 mil beneficiários.",
+          "Implementei a segurança do dispositivo com Play Integrity (Android) e App Attest (iOS) e a autenticação OAuth com Keycloak, com a atestação validada pelo back-end antes do acesso à conta.",
+          "Criei o fluxo de verificação de identidade com extração de dados de documento e prova de vida facial (AWS Rekognition) e a leitura de cartões NFC usada nos fluxos de pagamento, integrados por platform channels em Kotlin e Swift.",
+          "Acompanho a estabilidade com Firebase Crashlytics (98% das sessões sem crash em homologação) e estruturei a CI que valida cada pull request em cerca de 10 minutos no Jenkins, com análise estática, testes automatizados e gate de cobertura; a publicação roda no Azure Pipelines com Fastlane, separada por ambiente, e gera, assina e envia a versão certa para as lojas em 30 a 60 minutos, sem escolha manual.",
+          "Atuo como referência técnica do time: defini os padrões de arquitetura (Clean Architecture, BLoC/Cubit, get_it, go_router), faço code review e participo das decisões técnicas e da estratégia de entrega para produção."
         ],
         "en": [
-          "Built a public-sector financial app in Flutter with banking-grade security requirements, now in user acceptance testing with 98% crash-free sessions and expected to serve around 20,000 beneficiaries at launch.",
-          "Created the identity verification flow combining document data extraction with AWS Rekognition face liveness, integrated through platform channels in Kotlin and Swift.",
-          "Implemented OAuth authentication with Keycloak and device security with App Attest (iOS) and Play Integrity (Android), and unblocked iOS NFC reading with a native platform channel when the Flutter package fell short.",
-          "Set up the CI pipeline that validates each pull request in about 10 minutes on Jenkins (formatting, static analysis, automated tests and a coverage gate), wrote integration tests with integration_test and automated store releases with Fastlane.",
-          "Serve as the team technical reference: defined the architecture standards (Clean Architecture, BLoC/Cubit, get_it, go_router), review pull requests and support technical decisions with the Tech Lead."
+          "Built, in Flutter with native integrations in Kotlin and Swift, a public-sector financial app with banking-grade security requirements, now in user acceptance testing and expected to serve around 20,000 beneficiaries.",
+          "Implemented device security with Play Integrity (Android) and App Attest (iOS) and OAuth authentication with Keycloak, with attestation validated by the back end before account access.",
+          "Created the identity verification flow with document data extraction and face liveness (AWS Rekognition), plus the NFC card reading used in payment flows, integrated through platform channels in Kotlin and Swift.",
+          "Monitor stability with Firebase Crashlytics (98% crash-free sessions in user acceptance testing) and set up the CI pipeline that validates each pull request in about 10 minutes on Jenkins, with static analysis, automated tests and a coverage gate; releases run on Azure Pipelines with Fastlane, per environment, building, signing and shipping the right version to both stores in 30 to 60 minutes with no manual selection.",
+          "Serve as the team technical reference: defined the architecture standards (Clean Architecture, BLoC/Cubit, get_it, go_router), review pull requests and take part in technical decisions and the production release strategy."
         ]
       },
       "tecnologias": [
@@ -135,13 +136,13 @@
         "pt": [
           "Publiquei 23 apps para a universidade e o Governo Federal (Ministério da Saúde e Ministério do Turismo), em sua maioria bibliotecas digitais white-label em Flutter, somando mais de 5.500 downloads na App Store e no Google Play.",
           "Assumi o MTUR Games a partir de um código legado problemático e publiquei nas duas lojas os 10 jogos educativos em React Native e TypeScript que capacitam profissionais do turismo a atender pessoas com deficiência.",
-          "Conduzi o ciclo completo dos apps, de requisitos e arquitetura MVVM com Provider a testes unitários e de widget, publicação e manutenção em produção.",
+          "Conduzi o ciclo completo dos apps, de requisitos e arquitetura MVVM com Provider a testes unitários e de widget, publicação e manutenção em produção, incluindo APIs de apoio em TypeScript.",
           "Integrei Firebase (Auth, Firestore, Crashlytics, Analytics, Cloud Messaging) para monitorar falhas em produção, medir o uso e enviar notificações push."
         ],
         "en": [
           "Published 23 apps for the university and the Brazilian Federal Government (Ministry of Health and Ministry of Tourism), mostly white-label digital libraries in Flutter, totaling over 5,500 downloads on the App Store and Google Play.",
           "Took over MTUR Games from a troubled legacy codebase and shipped to both stores 10 educational games in React Native and TypeScript that train tourism professionals to assist people with disabilities.",
-          "Owned the full app lifecycle, from requirements and MVVM architecture with Provider to unit and widget testing, release and production maintenance.",
+          "Owned the full app lifecycle, from requirements and MVVM architecture with Provider to unit and widget testing, release and production maintenance, including supporting APIs in TypeScript.",
           "Integrated Firebase (Auth, Firestore, Crashlytics, Analytics, Cloud Messaging) to monitor production crashes, track usage and send push notifications."
         ]
       },
@@ -497,11 +498,11 @@
     "_uso": "Textos prontos para colar. Limites: título 220 caracteres, Sobre 2.600 caracteres.",
     "titulo": {
       "pt": "Desenvolvedor Mobile | Flutter, Kotlin e Swift | Apps financeiros, segurança e CI/CD | 23 apps publicados | Mestre em Ciência da Computação",
-      "en": "Flutter Mobile Developer | Kotlin & Swift | Clean Architecture, BLoC, testing & CI/CD | 23 published apps | M.Sc. in Computer Science"
+      "en": "Mobile Developer | Flutter, Kotlin & Swift | Financial apps, security & CI/CD | 23 published apps | M.Sc. in Computer Science"
     },
     "sobre": {
-      "pt": "Sou desenvolvedor mobile com 4 anos de experiência em Flutter e Dart, com integrações nativas em Kotlin e Swift.\n\nPubliquei 23 apps na App Store e no Google Play, com mais de 5.500 downloads, a maioria bibliotecas digitais para a UNA-SUS/UFMA, o Ministério da Saúde e o Ministério do Turismo. Comecei no desenvolvimento mobile do zero justamente nesse projeto, e cuido do ciclo completo dos apps: requisitos, arquitetura, testes, publicação e manutenção.\n\nHoje, na Citiesoft, construo um app financeiro do setor público com requisitos de segurança de nível bancário. Criei a verificação de identidade com prova de vida facial (AWS Rekognition) via platform channels, implementei OAuth com Keycloak, App Attest e Play Integrity, e estruturei a CI que valida cada pull request em cerca de 10 minutos. O app está em homologação com 98% das sessões sem crash. Também sou a referência técnica do time em arquitetura (Clean Architecture e BLoC) e code review.\n\nUso IA no dia a dia de desenvolvimento (Claude Code), sou Mestre em Ciência da Computação pela UFMA, com pesquisa em IHC e UX, e tenho inglês avançado (C1, EF SET).\n\nProjetos e apps publicados: arthurpassos.com",
-      "en": "I'm a mobile developer with 4 years of experience in Flutter and Dart, with native integrations in Kotlin and Swift.\n\nI've published 23 apps on the App Store and Google Play, with over 5,500 downloads, mostly digital libraries for UNA-SUS/UFMA, Brazil's Ministry of Health and Ministry of Tourism. I learned mobile development from scratch on that project, and I own the full app lifecycle: requirements, architecture, testing, release and maintenance.\n\nToday at Citiesoft I'm building a public-sector financial app with banking-grade security requirements. I created the identity verification flow with face liveness (AWS Rekognition) through platform channels, implemented OAuth with Keycloak, App Attest and Play Integrity, and set up a CI pipeline that validates every pull request in about 10 minutes. The app is in user acceptance testing at 98% crash-free sessions. I'm also the team's technical reference for architecture (Clean Architecture and BLoC) and code review.\n\nI use AI in my daily development workflow (Claude Code), hold an M.Sc. in Computer Science from UFMA with research in HCI and UX, and speak advanced English (C1, EF SET).\n\nProjects and published apps: arthurpassos.com"
+      "pt": "Sou desenvolvedor mobile com 4 anos de experiência e construo apps financeiros seguros, unindo Flutter e código nativo em Kotlin e Swift.\n\nPubliquei 23 apps na App Store e no Google Play, com mais de 5.500 downloads, a maioria bibliotecas digitais para a UNA-SUS/UFMA, o Ministério da Saúde e o Ministério do Turismo. Comecei no desenvolvimento mobile do zero justamente nesse projeto, e cuido do ciclo completo dos apps: requisitos, arquitetura, testes, publicação e manutenção.\n\nHoje, na Citiesoft, construo um app financeiro do setor público com requisitos de segurança de nível bancário. Criei a verificação de identidade com prova de vida facial (AWS Rekognition) via platform channels, implementei OAuth com Keycloak, App Attest e Play Integrity, e estruturei a CI que valida cada pull request em cerca de 10 minutos. O app está em homologação com 98% das sessões sem crash. Também sou a referência técnica do time em arquitetura (Clean Architecture e BLoC) e code review.\n\nUso IA no dia a dia de desenvolvimento (Claude Code), sou Mestre em Ciência da Computação pela UFMA, com pesquisa em IHC e UX, e tenho inglês avançado (C1, EF SET).\n\nProjetos e apps publicados: arthurpassos.com",
+      "en": "I'm a mobile developer with 4 years of experience building secure financial apps, combining Flutter with native code in Kotlin and Swift.\n\nI've published 23 apps on the App Store and Google Play, with over 5,500 downloads, mostly digital libraries for UNA-SUS/UFMA, Brazil's Ministry of Health and Ministry of Tourism. I learned mobile development from scratch on that project, and I own the full app lifecycle: requirements, architecture, testing, release and maintenance.\n\nToday at Citiesoft I'm building a public-sector financial app with banking-grade security requirements. I created the identity verification flow with face liveness (AWS Rekognition) through platform channels, implemented OAuth with Keycloak, App Attest and Play Integrity, and set up a CI pipeline that validates every pull request in about 10 minutes. The app is in user acceptance testing at 98% crash-free sessions. I'm also the team's technical reference for architecture (Clean Architecture and BLoC) and code review.\n\nI use AI in my daily development workflow (Claude Code), hold an M.Sc. in Computer Science from UFMA with research in HCI and UX, and speak advanced English (C1, EF SET).\n\nProjects and published apps: arthurpassos.com"
     },
     "competencias_destaque": [
       "Flutter",
@@ -513,6 +514,7 @@
   },
   "posicionamento": {
     "pt": "Desenvolvedor Mobile que constrói apps financeiros seguros, unindo Flutter e código nativo em Kotlin e Swift.",
-    "_uso": "Frase central: título do currículo, abertura do resumo, título do LinkedIn e topo do portfólio partem dela."
+    "_uso": "Frase central: título do currículo, abertura do resumo, título do LinkedIn e topo do portfólio partem dela.",
+    "en": "Mobile developer who builds secure financial apps, combining Flutter with native code in Kotlin and Swift."
   }
 }
