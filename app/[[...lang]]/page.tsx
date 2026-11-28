@@ -216,7 +216,9 @@ export default async function Home({ params }: { params: Params }) {
           <a href={`mailto:${profile.email}`} className="holo break-all font-display text-xl font-semibold sm:text-3xl">
             {profile.email}
           </a>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-chrome rounded-full px-6 py-3 font-mono text-xs font-semibold uppercase tracking-widest">WhatsApp</a>
+            <a href={`mailto:${profile.email}`} className="btn-chrome rounded-full px-6 py-3 font-mono text-xs font-semibold uppercase tracking-widest">Email</a>
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className={link}>LinkedIn</a>
             <a href={profile.github} target="_blank" rel="noopener noreferrer" className={link}>GitHub</a>
             <a href={ui.resumeHref} download className={link}>{ui.resume}</a>

@@ -6,6 +6,7 @@ export const profile = {
   name: master.contato.nome,
   location: master.contato.cidade.pt,
   email: master.contato.email,
+  whatsapp: `https://wa.me/${master.contato.telefone.replace(/\D/g, "")}`,
   linkedin: master.contato.linkedin,
   github: master.contato.github,
 };
